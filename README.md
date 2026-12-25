@@ -57,6 +57,7 @@ It collects all relevant metrics and makes them available to Prometheus via the 
 
 | Elasticsearch | Plugin  | Release date |
 |---------------|---------|--------------|
+| 9.5.8         | 9.5.8.0 | Nov 25, 2026 |
 | 9.5.7         | 9.5.7.0 | Nov 24, 2026 |
 | 9.5.6         | 9.5.6.0 | Nov 06, 2026 |
 | 9.5.5         | 9.5.5.0 | Oct 10, 2026 |
@@ -93,7 +94,7 @@ It collects all relevant metrics and makes them available to Prometheus via the 
 
 ```
 ./bin/elasticsearch-plugin install -b \
-  https://github.com/mindw/elasticsearch-prometheus-exporter/releases/download/9.5.7.0/prometheus-exporter-9.5.7.0.zip
+  https://github.com/mindw/elasticsearch-prometheus-exporter/releases/download/9.5.8.0/prometheus-exporter-9.5.8.0.zip
 ```
 
 **Do not forget to restart the node after the installation!**
